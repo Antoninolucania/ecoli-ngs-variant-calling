@@ -1,0 +1,40 @@
+# Linux
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Alignment intermediates
+*.sam
+*.bam
+*.bai
+
+# FastQ
+*.fastq
+*.fastq.gz
+
+# Reference indexes
+*.amb
+*.ann
+*.bwt
+*.pac
+*.sa
+*.fai
+
+# Temporary files
+*.tmp
+
+# Conda
+.env
+
+# Mac
+.DS_Store
+reference/*
+!reference/.gitkeep
+qc/multiqc_data/

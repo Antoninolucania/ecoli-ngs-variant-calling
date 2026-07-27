@@ -1,0 +1,14 @@
+name: ngs
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - bwa
+  - samtools
+  - cutadapt
+  - sra-tools
+  - multiqc
+  - fastqc
+  - bedtools
+  - bcftools
+prefix: /home/owner/miniconda3/envs/ngs
